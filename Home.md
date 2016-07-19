@@ -1,3 +1,7 @@
 Welcome to the JAGURS-benchmarking wiki!
 
-The idea is to create a series of test based on the Synolakis et al. 2008 paper to benchmark the JAGURS model and assess the suitability of using it as a propagation and inundation model for tsunami
+Tasks
+1. create documents on how to use JAGURS
+2. test outputs against Donggala model completed in ANUGA 
+3. benchmark testing as per Synolakis et al., 2008
+
